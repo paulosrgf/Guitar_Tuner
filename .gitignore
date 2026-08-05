@@ -1,0 +1,14 @@
+# Node e Frontend
+frontend/node_modules/
+frontend/dist/
+.env
+
+# Python e Backend
+backend/__pycache__/
+*.pyc
+
+# Banco de Dados
+mongo_data/
+
+# Sistema Operacional
+.DS_Store
